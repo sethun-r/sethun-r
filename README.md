@@ -1,4 +1,4 @@
-<p align="center">
+[<p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sethun-r"><img src="https://www.gitskins.com/api/section/hero?username=sethun-r&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F224702394%3Fu%3D0000c380c7c8958afb60fff6191d9c301ab866a8%26v%3D4" alt="sethun-r hero visual" /></a>
 </p>
 
@@ -63,3 +63,4 @@
 </details>
 
 <p align="center"><sub>Sethun.R · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sethun-r">GitSkins</a></sub></p>
+](https://sethun-r.github.io/#gs-motion-work)
