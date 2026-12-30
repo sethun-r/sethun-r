@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="238" viewBox="0 0 900 238" role="img" aria-label="HOLDINGS">
+<title>HOLDINGS</title>
+<style>
+text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.mono,.label {font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+.label {letter-spacing:1.6px}
+.heavy {letter-spacing:-1px;stroke:#f3f7fc;stroke-width:.55px}
+.icon {letter-spacing:-.5px}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="898" height="236" fill="#0d1117" rx="12" stroke="#262f38" stroke-width="1.5"/>
+<text x="32" y="39" font-size="14" fill="#49c768" font-weight="700" text-anchor="start" class="label">▲  HOLDINGS</text>
+<rect x="1" y="59" width="898" height="1" fill="#262f38" rx="0" />
+<text x="32" y="102" font-size="17" fill="#f3f7fc" font-weight="700" text-anchor="start" class="mono">MINAZ</text><rect x="126" y="85" width="22" height="22" fill="#dda381" rx="6" /><text x="137" y="100.51" font-size="12.54" fill="#0d1117" font-weight="800" text-anchor="middle" class="icon">R</text><text x="162" y="102" font-size="18" fill="#d4dbe4" font-weight="500" text-anchor="start" class="">Minazuki</text><text x="663" y="102" font-size="15" fill="#a9b3bf" font-weight="500" text-anchor="end" class="mono">0 forks</text><text x="744" y="102" font-size="18" fill="#f3f7fc" font-weight="700" text-anchor="end" class="">★ 2</text><text x="868" y="102" font-size="16" fill="#49c768" font-weight="500" text-anchor="end" class="mono">▲ active</text>
+<rect x="32" y="120" width="836" height="1" fill="#262f38" rx="0" /><text x="32" y="151" font-size="17" fill="#f3f7fc" font-weight="700" text-anchor="start" class="mono">DUALS</text><rect x="126" y="134" width="22" height="22" fill="#8664e8" rx="6" /><text x="137" y="149.51" font-size="12.54" fill="#f3f7fc" font-weight="800" text-anchor="middle" class="icon">C#</text><text x="162" y="151" font-size="18" fill="#d4dbe4" font-weight="500" text-anchor="start" class="">dualsync</text><text x="663" y="151" font-size="15" fill="#a9b3bf" font-weight="500" text-anchor="end" class="mono">0 forks</text><text x="744" y="151" font-size="18" fill="#f3f7fc" font-weight="700" text-anchor="end" class="">★ 1</text><text x="868" y="151" font-size="16" fill="#49c768" font-weight="500" text-anchor="end" class="mono">▲ active</text>
+<rect x="32" y="169" width="836" height="1" fill="#262f38" rx="0" /><text x="32" y="200" font-size="17" fill="#f3f7fc" font-weight="700" text-anchor="start" class="mono">SETHU</text><rect x="126" y="183" width="22" height="22" fill="#ee613c" rx="6" /><text x="137" y="198.51" font-size="12.54" fill="#f3f7fc" font-weight="800" text-anchor="middle" class="icon">5</text><text x="162" y="200" font-size="18" fill="#d4dbe4" font-weight="500" text-anchor="start" class="">sethun-r.github.io</text><text x="663" y="200" font-size="15" fill="#a9b3bf" font-weight="500" text-anchor="end" class="mono">0 forks</text><text x="744" y="200" font-size="18" fill="#f3f7fc" font-weight="700" text-anchor="end" class="">★ 0</text><text x="868" y="200" font-size="16" fill="#49c768" font-weight="500" text-anchor="end" class="mono">▲ active</text>
+</svg>

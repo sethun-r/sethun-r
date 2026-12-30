@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="230" viewBox="0 0 450 230" role="img" aria-label="COMPANY PROFILE">
+<title>COMPANY PROFILE</title>
+<style>
+text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.mono,.label {font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+.label {letter-spacing:1.6px}
+.heavy {letter-spacing:-1px;stroke:#f3f7fc;stroke-width:.55px}
+.icon {letter-spacing:-.5px}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="448" height="228" fill="#0d1117" rx="12" stroke="#262f38" stroke-width="1.5"/>
+<text x="20" y="39" font-size="14" fill="#49c768" font-weight="700" text-anchor="start" class="label">▲  COMPANY PROFILE</text>
+<rect x="1" y="59" width="448" height="1" fill="#262f38" rx="0" />
+<text x="20" y="106" font-size="29" fill="#f3f7fc" font-weight="900" text-anchor="start" class="heavy">Sethun.R</text>
+<text x="20" y="136" font-size="17" fill="#ced6e0" font-weight="400" text-anchor="start" class="">Veni ~ Vidi ~ Vici</text>
+<text x="20" y="164" font-size="16" fill="#ced6e0" font-weight="400" text-anchor="start" class="">Desktop apps in Rust and C#.</text>
+<text x="20" y="202" font-size="14" fill="#a9b3bf" font-weight="500" text-anchor="start" class="mono">2 followers  ·  4 repositories  ·  4 stars</text>
+<circle cx="384" cy="117" r="40" fill="#faf9fb" stroke="#49c768" stroke-width="4"/><g transform="translate(384 117) scale(0.06720000000000001) translate(-625 -630)"><path fill="#2d2d2e" d="M279 979 756 384 Q778 355 740 355 H506 Q472 355 492 387 L812 857 C840 901 812 945 769 945 H495 C449 945 426 902 457 862 L912 282 H971 L506 874 Q486 904 519 904 H751 Q785 904 766 872 L446 397 C418 354 450 313 491 313 H758 C804 313 831 354 801 391 L337 979 Z"/></g>
+</svg>

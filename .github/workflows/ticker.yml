@@ -1,0 +1,44 @@
+name: Refresh contribution ticker
+
+on:
+  schedule:
+    - cron: '7 18 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/ticker.yml'
+      - 'scripts/**'
+
+concurrency:
+  group: profile-ticker
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test the rolling price, weekly volume and streaks
+        run: node --test scripts/metrics.test.mjs
+      - name: Build desktop and mobile charts from public GitHub activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/render.mjs
+      - name: Publish changed charts only
+        run: |
+          git add -- cards/*.svg
+          if git diff --cached --quiet; then
+            echo "All profile charts are current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public contribution charts"
+          git push origin HEAD:main
