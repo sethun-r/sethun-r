@@ -197,5 +197,5 @@ text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono","Courier
 
 <text x="20" y="247" font-size="12" fill="#56545a" font-weight="500" text-anchor="start" class="">STREAK</text><text x="20" y="272" font-size="21" fill="#262527" font-weight="700" text-anchor="start" class="ui">1 day</text>
 <text x="161" y="247" font-size="12" fill="#56545a" font-weight="500" text-anchor="start" class="">LONGEST</text><text x="161" y="272" font-size="21" fill="#262527" font-weight="700" text-anchor="start" class="ui">3 days</text>
-<text x="302" y="247" font-size="12" fill="#56545a" font-weight="500" text-anchor="start" class="">PAST YEAR</text><text x="302" y="272" font-size="21" fill="#262527" font-weight="700" text-anchor="start" class="ui">64</text>
+<text x="302" y="247" font-size="12" fill="#56545a" font-weight="500" text-anchor="start" class="">PAST YEAR</text><text x="302" y="272" font-size="21" fill="#262527" font-weight="700" text-anchor="start" class="ui">65</text>
 </svg>
