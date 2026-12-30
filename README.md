@@ -7,7 +7,7 @@
 <p align="center"><a href="https://github.com/sethun-r">GitHub</a></p>
 
 <details open>
-<summary><b>📌 Top projects</b></summary>
+<summary><b>📌 Top Projects</b></summary>
 <br/>
 
 <p align="center">
