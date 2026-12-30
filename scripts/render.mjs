@@ -97,14 +97,18 @@ function neofetch(w) {
   const small=w<600, pad=small?20:30, end=w-pad, left=small?pad:389;
   const top=small?242:93;
   const size=small?14.8:16;
-  const height=top+476;
   const langs=profile.languages.slice(0,4).map(l=>l.name).join(', ');
   const fields=[
     ['Name','Sethun.R'],
-    ['Role','Frontend or full-stack engineer'],
+    ['Role','Cyber Security undergraduate'],
+    ['Location','Sri Lanka'],
     ['Uptime',uptime(profile.joined,stats.date)+' on GitHub'],
     ['Languages',langs]
   ];
+  const aboutY=top+44+fields.length*24;
+  const contactY=aboutY+67;
+  const statsY=contactY+92;
+  const height=statsY+177;
   const pairs=[
     ['Repos',profile.repositories,'Stars',profile.stars],
     ['Followers',profile.followers,'Following',profile.following],
@@ -118,15 +122,15 @@ function neofetch(w) {
     glyphs(small?w/2:192,small?136:height/2,small?150:286),
     group(left,end,top,commandUser),
     ...fields.map(([key,v],i)=>row(left,end,top+27+i*24,key,v,size)),
-    group(left,end,top+140,'About'),
-    text(left,top+166,'Veni ~ Vidi ~ Vici',size,ink,500),
-    group(left,end,top+207,'Contact'),
-    row(left,end,top+234,'GitHub','github.com/sethun-r',size),
-    row(left,end,top+258,'Portfolio','sethun-r.github.io',size),
-    group(left,end,top+299,'GitHub Stats'),
-    rect(mid,top+312,1,94,edge),
+    group(left,end,aboutY,'About'),
+    text(left,aboutY+26,'Veni ~ Vidi ~ Vici',size,ink,500),
+    group(left,end,contactY,'Contact'),
+    row(left,end,contactY+27,'GitHub','github.com/sethun-r',size),
+    row(left,end,contactY+51,'Portfolio','sethun-r.github.io',size),
+    group(left,end,statsY,'GitHub Stats'),
+    rect(mid,statsY+13,1,94,edge),
     ...pairs.map(([k1,v1,k2,v2],i)=>{
-      const y=top+327+i*24;
+      const y=statsY+28+i*24;
       return row(left,mid-13,y,k1,v1,size)+row(mid+13,end,y,k2,v2,size);
     }),
     prompt(pad,height-28,'',true,true),
