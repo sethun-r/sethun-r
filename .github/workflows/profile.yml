@@ -1,4 +1,4 @@
-name: Refresh contribution ticker
+name: Refresh Neofetch profile
 
 on:
   schedule:
@@ -7,11 +7,11 @@ on:
   push:
     branches: [main]
     paths:
-      - '.github/workflows/ticker.yml'
+      - '.github/workflows/profile.yml'
       - 'scripts/**'
 
 concurrency:
-  group: profile-ticker
+  group: profile-neofetch
   cancel-in-progress: false
 
 permissions:
@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Test the rolling price, weekly volume and streaks
+      - name: Test account age, contribution totals and streaks
         run: node --test scripts/metrics.test.mjs
       - name: Build desktop and mobile charts from public GitHub activity
         env:
@@ -40,5 +40,5 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh public contribution charts"
+          git commit -m "Update Neofetch profile data"
           git push origin HEAD:main

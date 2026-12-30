@@ -1,18 +1,22 @@
-# Contribution ticker
+# Neofetch profile
 
-The displayed price is fictional. Each weekly candle compares two consecutive weekly closes. A close is $0.30 per contribution in the preceding 30 days, including that day. The change compares the latest close with the close four weeks ago. The lower bars count contributions in each seven-day period.
+The profile uses four SVG panels with separate layouts for desktop and mobile. The terminal logo comes from the rounded portfolio mark represented in `monogram.txt`.
 
-The holdings show selected public projects. A project is active if it received a push in the last 90 days. Sector percentages are shares of the total bytes GitHub reports for original public projects. The five longest bars are scaled to the leading language. Streaks cover GitHub’s public contribution calendar for the last year.
+## Data
 
-## Refreshing the cards
+The account creation date determines uptime. The statistics use the public GitHub contribution calendar for the past year. Each square in the 26-week grid represents one day. The current streak counts consecutive active days ending on the calendar’s last date.
 
-The workflow runs daily at 18:07 UTC. Select **Actions → Refresh contribution ticker → Run workflow** for a manual refresh. The bot commits only changed SVG files under `cards/`.
+The language list shows the five most used languages in original public repositories, excluding the profile repository. Percentages use all language bytes as the denominator. The longest bar represents the most used language.
 
-To preview locally, use Node.js 22 or later and run these commands from the repository root.
+## Refreshing the panels
+
+GitHub Actions runs daily at 18:07 UTC. For a manual refresh, choose **Actions → Refresh Neofetch profile → Run workflow**. The bot commits only changed SVG files under `cards/`.
+
+To preview with Node.js 22 or later, run these commands in the repository root.
 
 ```sh
 node --test scripts/metrics.test.mjs
 node scripts/render.mjs
 ```
 
-The generator uses only Node.js built-ins. It checks the public contribution totals before writing the cards. Existing graphics remain available if GitHub returns incomplete data.
+The script uses Node.js built-ins and validates the contribution data before it replaces any panels.

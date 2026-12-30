@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 
 const owner = 'sethun-r';
 const api = 'https://api.github.com';
-const sample = process.env.TICKER_FIXTURES;
+const sample = process.env.PROFILE_FIXTURES;
 
 async function request(url, file, html = false) {
   if (sample) {
@@ -65,36 +65,36 @@ export async function loadProfile() {
   }
   const total = [...langs.values()].reduce((a,b)=>a+b,0);
   assert(total > 0, 'Missing GitHub language stats');
-  const holdings = ['Minazuki','dualsync','sethun-r.github.io'].map(name => originals.find(r=>r.name===name)).filter(Boolean);
-  assert(holdings.length > 0, 'No featured repositories found');
+  const projects = ['Minazuki','dualsync','sethun-r.github.io'].map(name => originals.find(r=>r.name===name)).filter(Boolean);
+  assert(projects.length > 0, 'No featured repositories found');
   return {
-    days:parseCalendar(calendar), holdings, followers:user.followers, repositories:repos.length,
+    days:parseCalendar(calendar), projects, joined:user.created_at, following:user.following, followers:user.followers, repositories:repos.length,
     stars:repos.reduce((s,repo)=>s+repo.stargazers_count,0),
     languages:[...langs.entries()].sort((a,b)=>b[1]-a[1]).slice(0,5).map(([name,n])=>({name,share:n/total}))
   };
 }
 
-// Each candle closes at the 30-day trailing count for that week. The comparison
-// uses the same 30-day window ending four weeks ago. Volume is seven-day activity.
+// Calendar months, so the reported uptime changes on a monthly anniversary.
+export function uptime(joined, date) {
+  const start=new Date(joined), end=new Date(date);
+  const years=end.getUTCFullYear()-start.getUTCFullYear();
+  const lastDay=new Date(Date.UTC(end.getUTCFullYear(),end.getUTCMonth()+1,0)).getUTCDate();
+  const birthday=Math.min(start.getUTCDate(),lastDay);
+  const total=12*years+end.getUTCMonth()-start.getUTCMonth()-(end.getUTCDate()<birthday?1:0);
+  const y=Math.floor(total/12), m=total%12;
+  return [y && y+' year'+(y===1?'':'s'),m && m+' month'+(m===1?'':'s')].filter(Boolean).join(', ') || 'Under a month';
+}
+
 export function metrics(days) {
-  const values = days.map(d => d.count);
-  const sum = (end,n) => values.slice(end-n,end).reduce((a,b)=>a+b,0);
-  const prices = Array.from({length:27},(_,i)=>sum(values.length-(26-i)*7,30));
-  const candles = prices.slice(1).map((close,i)=>({
-    open:prices[i], close, volume:sum(values.length-(25-i)*7,7)
-  }));
-  const last = prices.at(-1), prior = prices.at(-5);
-  let current = 0, longest = 0;
+  const values=days.map(d=>d.count);
+  let current=0,longest=0,annual=0,active=0;
   for (const n of values) {
-    current = n ? current+1 : 0;
-    longest = Math.max(longest, current);
+    current=n?current+1:0;
+    longest=Math.max(longest,current);
+    annual+=n;
+    if(n) active++;
   }
-  const date = days.at(-1).date;
-  const gap = 6 - new Date(date).getUTCDay();
-  return {
-    date, candles, current, longest, last, prior,
-    quote:'$'+(last*.30).toFixed(2), change: prior ? (last/prior-1)*100 : null,
-    annual:sum(values.length,values.length),
-    grid:values.slice(-(26*7-gap)).concat(Array(gap).fill(null))
-  };
+  const date=days.at(-1).date;
+  const gap=6-new Date(date).getUTCDay();
+  return {date,current,longest,annual,active,grid:values.slice(-(26*7-gap)).concat(Array(gap).fill(null))};
 }

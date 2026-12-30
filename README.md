@@ -1,34 +1,29 @@
-<a href="https://sethun-r.github.io/?section=work">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./cards/ticker-small.svg">
-    <img width="100%" alt="$SETHU · Sethun.R contribution price and weekly trading volume over 26 weeks" src="./cards/ticker.svg">
-  </picture>
-</a>
-
-<sub>$SETHU is a fictional ticker. Each GitHub contribution in the last 30 days adds 30¢ to the price.</sub>
-
 <a href="https://sethun-r.github.io/?section=about">
   <picture>
-    <source media="(max-width: 600px)" srcset="./cards/company-small.svg">
-    <img width="100%" alt="Sethun.R · Veni ~ Vidi ~ Vici · I build desktop apps in Rust and C#" src="./cards/company.svg">
+    <source media="(max-width: 600px)" srcset="./cards/neofetch-small.svg">
+    <img width="100%" alt="sethun-r@github · neofetch · Sethun.R, frontend or full-stack engineer. Veni ~ Vidi ~ Vici. View my portfolio." src="./cards/neofetch.svg">
   </picture>
 </a>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./cards/holdings-small.svg">
-  <img width="100%" alt="Holdings · Minazuki, DualSync and my portfolio" src="./cards/holdings.svg">
-</picture>
+<a href="https://sethun-r.github.io/?section=work">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./cards/projects-small.svg">
+    <img width="100%" alt="ls ~/projects · Minazuki for live wallpapers, DualSync for synchronized audio and my portfolio" src="./cards/projects.svg">
+  </picture>
+</a>
 
 [Minazuki](https://github.com/sethun-r/Minazuki) · [DualSync](https://github.com/sethun-r/dualsync) · [sethun-r.github.io](https://sethun-r.github.io/)
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./cards/allocation-small.svg">
-  <img width="100%" alt="Sector allocation · Top five languages by code size in my public projects" src="./cards/allocation.svg">
+  <source media="(max-width: 600px)" srcset="./cards/languages-small.svg">
+  <img width="100%" alt="cat languages.txt · Top five programming languages in my public projects by code size" src="./cards/languages.svg">
 </picture>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./cards/volume-small.svg">
-  <img width="100%" alt="Volume · My last 26 weeks of contributions and my current and longest streaks" src="./cards/volume.svg">
+  <source media="(max-width: 600px)" srcset="./cards/activity-small.svg">
+  <img width="100%" alt="git log · My last 26 weeks of GitHub contributions and current and longest streaks" src="./cards/activity.svg">
 </picture>
 
-[Portfolio](https://sethun-r.github.io/) · [All repositories](https://github.com/sethun-r?tab=repositories)
+<p align="center">
+  <code>~/links</code> &nbsp; <a href="https://sethun-r.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/sethun-r?tab=repositories">GitHub</a>
+</p>

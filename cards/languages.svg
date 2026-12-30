@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="317" viewBox="0 0 900 317" role="img" aria-label="Top languages by share of code">
+<title>Top languages by share of code</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono","Courier New",monospace}
+.ui,.icon{font-family:Gotham,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.025em}
+.prompt{letter-spacing:-.035em}
+@media(prefers-reduced-motion:no-preference){.cursor{animation:blink 1.25s step-end infinite}@keyframes blink{0%,65%,100%{opacity:1}66%,99%{opacity:0}}}
+</style>
+<rect x="1" y="1" width="898" height="315" fill="#faf9fb" rx="16" stroke="#d9d8dc" stroke-width="1.5"/>
+<path d="M2 33V17Q2 2 17 2H883Q898 2 898 17V33Z" fill="#efedf0"/>
+<circle cx="31" cy="17.5" r="5.25" fill="#434247"/>
+<circle cx="48" cy="17.5" r="5.25" fill="#858489"/>
+<circle cx="65" cy="17.5" r="5.25" fill="#bcbac1"/>
+<rect x="2" y="33" width="896" height="1" fill="#d9d8dc" rx="0" />
+<text x="31" y="73" font-size="17" fill="#56545a" font-weight="600" text-anchor="start" class="prompt">$</text><text x="50.3" y="73" font-size="17" fill="#262527" font-weight="700" text-anchor="start" class="">cat languages.txt</text><rect x="231.6" y="59" width="9" height="17" fill="#262527" rx="1" class="cursor"/>
+<rect x="31" y="103" width="23" height="23" fill="#262527" rx="6" /><text x="42.5" y="119.215" font-size="12.65" fill="#faf9fb" font-weight="700" text-anchor="middle" class="icon">C#</text><text x="64" y="121" font-size="16" fill="#262527" font-weight="600" text-anchor="start" class="">C#</text><rect x="228" y="108" width="565" height="14" fill="#e5e4e8" rx="7" /><rect x="228" y="108" width="565" height="14" fill="#262527" rx="7" /><text x="869" y="121" font-size="16" fill="#56545a" font-weight="500" text-anchor="end" class="">32%</text>
+<rect x="31" y="144" width="23" height="23" fill="#262527" rx="6" /><text x="42.5" y="160.215" font-size="12.65" fill="#faf9fb" font-weight="700" text-anchor="middle" class="icon">R</text><text x="64" y="162" font-size="16" fill="#262527" font-weight="600" text-anchor="start" class="">Rust</text><rect x="228" y="149" width="565" height="14" fill="#e5e4e8" rx="7" /><rect x="228" y="149" width="459.8" height="14" fill="#454448" rx="7" /><text x="869" y="162" font-size="16" fill="#56545a" font-weight="500" text-anchor="end" class="">26%</text>
+<rect x="31" y="185" width="23" height="23" fill="#262527" rx="6" /><text x="42.5" y="201.215" font-size="12.65" fill="#faf9fb" font-weight="700" text-anchor="middle" class="icon">JS</text><text x="64" y="203" font-size="16" fill="#262527" font-weight="600" text-anchor="start" class="">JavaScript</text><rect x="228" y="190" width="565" height="14" fill="#e5e4e8" rx="7" /><rect x="228" y="190" width="267.7" height="14" fill="#606065" rx="7" /><text x="869" y="203" font-size="16" fill="#56545a" font-weight="500" text-anchor="end" class="">15%</text>
+<path transform="translate(31 226) scale(0.9583333333333334)" d="M1 1h22l-2 20-9 3-9-3Z" fill="#262527"/><text x="42.5" y="242.215" font-size="12.65" fill="#faf9fb" font-weight="700" text-anchor="middle" class="icon">5</text><text x="64" y="244" font-size="16" fill="#262527" font-weight="600" text-anchor="start" class="">HTML</text><rect x="228" y="231" width="565" height="14" fill="#e5e4e8" rx="7" /><rect x="228" y="231" width="168.1" height="14" fill="#78777e" rx="7" /><text x="869" y="244" font-size="16" fill="#56545a" font-weight="500" text-anchor="end" class="">9%</text>
+<path transform="translate(31 267) scale(0.9583333333333334)" d="M1 1h22l-2 20-9 3-9-3Z" fill="#262527"/><text x="42.5" y="283.215" font-size="12.65" fill="#faf9fb" font-weight="700" text-anchor="middle" class="icon">3</text><text x="64" y="285" font-size="16" fill="#262527" font-weight="600" text-anchor="start" class="">CSS</text><rect x="228" y="272" width="565" height="14" fill="#e5e4e8" rx="7" /><rect x="228" y="272" width="96.1" height="14" fill="#929197" rx="7" /><text x="869" y="285" font-size="16" fill="#56545a" font-weight="500" text-anchor="end" class="">5%</text>
+</svg>

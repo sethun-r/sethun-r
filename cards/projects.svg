@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="255" viewBox="0 0 900 255" role="img" aria-label="Selected public projects">
+<title>Selected public projects</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono","Courier New",monospace}
+.ui,.icon{font-family:Gotham,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.025em}
+.prompt{letter-spacing:-.035em}
+@media(prefers-reduced-motion:no-preference){.cursor{animation:blink 1.25s step-end infinite}@keyframes blink{0%,65%,100%{opacity:1}66%,99%{opacity:0}}}
+</style>
+<rect x="1" y="1" width="898" height="253" fill="#faf9fb" rx="16" stroke="#d9d8dc" stroke-width="1.5"/>
+<path d="M2 33V17Q2 2 17 2H883Q898 2 898 17V33Z" fill="#efedf0"/>
+<circle cx="31" cy="17.5" r="5.25" fill="#434247"/>
+<circle cx="48" cy="17.5" r="5.25" fill="#858489"/>
+<circle cx="65" cy="17.5" r="5.25" fill="#bcbac1"/>
+<rect x="2" y="33" width="896" height="1" fill="#d9d8dc" rx="0" />
+<text x="31" y="73" font-size="17" fill="#56545a" font-weight="600" text-anchor="start" class="prompt">$</text><text x="50.3" y="73" font-size="17" fill="#262527" font-weight="700" text-anchor="start" class="">ls ~/projects</text><rect x="190.6" y="59" width="9" height="17" fill="#262527" rx="1" class="cursor"/>
+<text x="31" y="123" font-size="15" fill="#56545a" font-weight="400" text-anchor="start" class="">drwx</text><rect x="101" y="106" width="21" height="21" fill="#262527" rx="6" /><text x="111.5" y="120.805" font-size="11.55" fill="#faf9fb" font-weight="700" text-anchor="middle" class="icon">R</text><text x="131" y="123" font-size="16" fill="#262527" font-weight="700" text-anchor="start" class="">Minazuki/</text><text x="357" y="123" font-size="16" fill="#56545a" font-weight="400" text-anchor="start" class="ui">Live wallpapers for Windows and macOS</text><text x="869" y="123" font-size="16" fill="#262527" font-weight="600" text-anchor="end" class="ui">★ 2</text>
+<rect x="31" y="141" width="838" height="1" fill="#d9d8dc" rx="0" /><text x="31" y="172" font-size="15" fill="#56545a" font-weight="400" text-anchor="start" class="">drwx</text><rect x="101" y="155" width="21" height="21" fill="#262527" rx="6" /><text x="111.5" y="169.805" font-size="11.55" fill="#faf9fb" font-weight="700" text-anchor="middle" class="icon">C#</text><text x="131" y="172" font-size="16" fill="#262527" font-weight="700" text-anchor="start" class="">dualsync/</text><text x="357" y="172" font-size="16" fill="#56545a" font-weight="400" text-anchor="start" class="ui">Synced audio across two Windows laptops</text><text x="869" y="172" font-size="16" fill="#262527" font-weight="600" text-anchor="end" class="ui">★ 1</text>
+<rect x="31" y="190" width="838" height="1" fill="#d9d8dc" rx="0" /><text x="31" y="221" font-size="15" fill="#56545a" font-weight="400" text-anchor="start" class="">drwx</text><path transform="translate(101 204) scale(0.875)" d="M1 1h22l-2 20-9 3-9-3Z" fill="#262527"/><text x="111.5" y="218.805" font-size="11.55" fill="#faf9fb" font-weight="700" text-anchor="middle" class="icon">5</text><text x="131" y="221" font-size="16" fill="#262527" font-weight="700" text-anchor="start" class="">sethun-r.github.io/</text><text x="357" y="221" font-size="16" fill="#56545a" font-weight="400" text-anchor="start" class="ui">My personal portfolio</text><text x="869" y="221" font-size="16" fill="#262527" font-weight="600" text-anchor="end" class="ui">★ 0</text>
+</svg>
