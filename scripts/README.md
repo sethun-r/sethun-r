@@ -1,6 +1,10 @@
 # Neofetch profile
 
-The profile uses four SVG panels with separate layouts for desktop and mobile. The terminal logo comes from the rounded portfolio mark represented in `monogram.txt`.
+The profile uses eight SVG panels with separate layouts for desktop and mobile. The terminal logo comes from the rounded portfolio mark represented in `monogram.txt`.
+
+## Bio
+
+The white bio panels use the Markdown inside the “Read my bio as text” section of the profile README. Edit the text there, keeping the four headings, lists and table. The next refresh renders both the 900-pixel and 450-pixel layouts. The image descriptions in the README can be edited separately.
 
 ## Data
 

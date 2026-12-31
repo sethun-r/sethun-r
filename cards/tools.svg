@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="411" viewBox="0 0 900 411" role="img" aria-label="Tools &amp; technologies">
+<title>Tools &amp; technologies</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono","Courier New",monospace}
+.ui,.icon{font-family:Gotham,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.025em}
+.prompt{letter-spacing:-.035em}
+@media(prefers-reduced-motion:no-preference){.cursor{animation:blink 1.25s step-end infinite}@keyframes blink{0%,65%,100%{opacity:1}66%,99%{opacity:0}}}
+</style>
+<rect x="1" y="1" width="898" height="409" fill="#faf9fb" rx="16" stroke="#d9d8dc" stroke-width="1.5"/>
+<path d="M2 33V17Q2 2 17 2H883Q898 2 898 17V33Z" fill="#efedf0"/>
+<circle cx="31" cy="17.5" r="5.25" fill="#434247"/>
+<circle cx="48" cy="17.5" r="5.25" fill="#858489"/>
+<circle cx="65" cy="17.5" r="5.25" fill="#bcbac1"/>
+<rect x="2" y="33" width="896" height="1" fill="#d9d8dc" rx="0" />
+<text x="31" y="73" font-size="17" fill="#56545a" font-weight="600" text-anchor="start" class="prompt">$</text><text x="50.3" y="73" font-size="17" fill="#262527" font-weight="700" text-anchor="start" class="">cat tools.conf</text><rect x="200.8" y="59" width="9" height="17" fill="#262527" rx="1" class="cursor"/>
+<text x="450" y="23" font-size="16" fill="#56545a" font-weight="600" text-anchor="middle" class="ui">Tools &amp; technologies</text>
+<path transform="translate(43 121) rotate(0) scale(0.9166666666666666) translate(-12 -12)" d="M12 2 3.5 5v6c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5ZM8.4 11.8l2.5 2.5 4.9-5" fill="none" stroke="#262527" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="127" font-size="16" fill="#262527" font-weight="650" text-anchor="start" class="">Security</text>
+<text x="292" y="127" font-size="18.5" fill="#56545a" font-weight="400" text-anchor="start" class="ui">Nmap, Zenmap, Wireshark, Burp Suite</text>
+<rect x="31" y="149" width="838" height="1" fill="#d9d8dc" rx="0" />
+<path transform="translate(43 177) rotate(0) scale(0.9166666666666666) translate(-12 -12)" d="M2 4h20v13H2ZM8 21h8m-4-4v4" fill="none" stroke="#262527" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="183" font-size="16" fill="#262527" font-weight="650" text-anchor="start" class="">Operating systems</text>
+<text x="292" y="183" font-size="18.5" fill="#56545a" font-weight="400" text-anchor="start" class="ui">Windows, Linux, Kali Linux</text>
+<rect x="31" y="205" width="838" height="1" fill="#d9d8dc" rx="0" />
+<path transform="translate(43 233) rotate(0) scale(0.9166666666666666) translate(-12 -12)" d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18" fill="none" stroke="#262527" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="239" font-size="16" fill="#262527" font-weight="650" text-anchor="start" class="">Development</text>
+<text x="292" y="239" font-size="18.5" fill="#56545a" font-weight="400" text-anchor="start" class="ui">Python, Git, GitHub</text>
+<rect x="31" y="261" width="838" height="1" fill="#d9d8dc" rx="0" />
+<path transform="translate(43 289) rotate(0) scale(0.9166666666666666) translate(-12 -12)" d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5" fill="none" stroke="#262527" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="295" font-size="16" fill="#262527" font-weight="650" text-anchor="start" class="">Virtualization</text>
+<text x="292" y="295" font-size="18.5" fill="#56545a" font-weight="400" text-anchor="start" class="ui">VMware</text>
+<rect x="31" y="317" width="838" height="1" fill="#d9d8dc" rx="0" />
+<path transform="translate(43 358) rotate(0) scale(0.9166666666666666) translate(-12 -12)" d="M22 12A10 10 0 112 12a10 10 0 0120 0ZM16.5 7.5 14 14l-6.5 2.5L10 10Z" fill="none" stroke="#262527" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="364" font-size="16" fill="#262527" font-weight="650" text-anchor="start" class="">Interests</text>
+<text x="292" y="351" font-size="18.5" fill="#56545a" font-weight="400" text-anchor="start" class="ui">Network security · Vulnerability research</text>
+<text x="292" y="377" font-size="18.5" fill="#56545a" font-weight="400" text-anchor="start" class="ui">Hardware hacking · AI &amp; automation</text>
+</svg>

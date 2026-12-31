@@ -1,4 +1,5 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { renderBio } from './bio.mjs';
 import { loadProfile, metrics, uptime } from './github.mjs';
 
 const profile=await loadProfile();
@@ -8,7 +9,7 @@ const mark = '<path fill="#2d2d2e" d="M279 979 756 384 Q778 355 740 355 H506 Q47
 const ink = '#262527', soft = '#56545a', page = '#faf9fb', edge = '#d9d8dc';
 const grays = ['#262527','#454448','#606065','#78777e','#929197'];
 const round = v => Math.round(v*10)/10;
-const esc = t => String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const esc = t => String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const fmt = n => n.toLocaleString('en-US');
 const text = (x,y,str,size=16,fill=ink,weight=400,anchor='start',cls='') =>
   `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" font-weight="${weight}" text-anchor="${anchor}" class="${cls}">${esc(str)}</text>`;
@@ -196,4 +197,5 @@ for (const width of [900,450]) {
     await writeFile(new URL(file,dir),draw(width));
   }
 }
+await renderBio(dir, { terminal, chrome, logo, text, rect, ink, soft, edge, round });
 console.log('Neofetch profile updated for '+stats.date);
