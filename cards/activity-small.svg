@@ -193,9 +193,9 @@ text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono","Courier
 <rect x="415" y="133.6" width="12.8" height="12.8" fill="#e6e5e8" rx="2.85" />
 <rect x="415" y="149.4" width="12.8" height="12.8" fill="#262527" rx="2.85" />
 <rect x="415" y="165.2" width="12.8" height="12.8" fill="#aaa9af" rx="2.85" />
+<rect x="415" y="181" width="12.8" height="12.8" fill="#e6e5e8" rx="2.85" />
 
-
-<text x="20" y="247" font-size="12" fill="#56545a" font-weight="500" text-anchor="start" class="">STREAK</text><text x="20" y="272" font-size="21" fill="#262527" font-weight="700" text-anchor="start" class="ui">2 days</text>
+<text x="20" y="247" font-size="12" fill="#56545a" font-weight="500" text-anchor="start" class="">STREAK</text><text x="20" y="272" font-size="21" fill="#262527" font-weight="700" text-anchor="start" class="ui">0 days</text>
 <text x="161" y="247" font-size="12" fill="#56545a" font-weight="500" text-anchor="start" class="">LONGEST</text><text x="161" y="272" font-size="21" fill="#262527" font-weight="700" text-anchor="start" class="ui">3 days</text>
 <text x="302" y="247" font-size="12" fill="#56545a" font-weight="500" text-anchor="start" class="">PAST YEAR</text><text x="302" y="272" font-size="21" fill="#262527" font-weight="700" text-anchor="start" class="ui">66</text>
 </svg>
